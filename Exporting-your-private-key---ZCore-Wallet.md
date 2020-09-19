@@ -4,5 +4,5 @@
 
 * Check addresses that have funds. You can export the private key for each address:
 
-* Download the latest release .html file. It is a page that you must run offline on your computer to generate your privatekeys:
+* Download the latest release `bip39-standalone.html` file. Run offline on your computer to generate your private keys:
 https://github.com/zcore-coin/bip39/releases
