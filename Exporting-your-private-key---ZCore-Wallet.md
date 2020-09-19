@@ -24,3 +24,7 @@ https://github.com/zcore-coin/bip39/releases
 
 * **Check the private keys of addresses that have funds:**<br><br>
 ![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0006.png)
+
+* **Open your Core Wallet's debug console. Enter the command to import the private key:**<br>
+`importprivkey "privkey"`
+<br>_Change "privkey" for your private key_
