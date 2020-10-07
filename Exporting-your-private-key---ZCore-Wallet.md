@@ -10,8 +10,9 @@
 ![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0003.png)
 <hr>
 
-* **Download the latest release `bip39-standalone.html` file. Run offline on your computer to generate your private keys:**<br>
-https://github.com/zcore-coin/bip39/releases
+* **Download the latest release `bip39-standalone.html` file:**<br>
+https://github.com/zcore-coin/bip39/releases<br><br>
+Run HTML file offline on your computer, open on your browser
 <hr>
 
 * **Enter your 24 word phrase in the `BIP39 Mnemonic` field:**<br><br>
