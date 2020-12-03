@@ -1,15 +1,3 @@
-* **Click on wallet you want to export your private keys :** <br><br>
-![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0001.png)
-<hr>
-
-* **Click on transactions and then on SHOW MY ADDRESS :** <br><br>
-![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0002.png)
-<hr>
-
-* **Check addresses that have funds. You can export the private key for each address:**<br><br>
-![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0003.png)
-<hr>
-
 * **Download the latest release `bip39-standalone.html` file:**<br>
 https://github.com/zcore-coin/bip39/releases<br><br>
 Run HTML file offline on your computer, open on your browser
@@ -23,7 +11,7 @@ Run HTML file offline on your computer, open on your browser
 ![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0005.png)
 <hr>
 
-* **Check the private keys of addresses that have funds:**<br><br>
+* **Check the private keys of yours addresses:**<br><br>
 ![](https://raw.githubusercontent.com/zcore-coin/bip39/master/tutorial/0006.png)
 
 * **Open your Core Wallet's debug console. Enter the command to import the private key:**<br>
